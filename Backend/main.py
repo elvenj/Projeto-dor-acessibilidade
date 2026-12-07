@@ -5,8 +5,10 @@ from contextlib import asynccontextmanager
 from dotenv import load_dotenv
 
 from Services.orm.ingestion import initialize_knowledge_base
+from Models.embedding_model import embedding_model
 from Models.llm import load_llm
 from Routes import chromaRoute, llmRoute
+from Services.navigation import load_voice_navigator
 
 load_dotenv()
 
@@ -16,6 +18,7 @@ PORT = int(os.getenv("PORT", 8080))
 async def lifespan(app: FastAPI):
     initialize_knowledge_base()
     app.state.llm = load_llm()
+    app.state.voice_navigator = load_voice_navigator(embedding_model)
 
     yield
 

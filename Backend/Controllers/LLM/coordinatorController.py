@@ -6,6 +6,7 @@ from pydantic import BaseModel, Field, HttpUrl, field_validator
 from redis.exceptions import RedisError
 
 from Agents.coordinatorAgent import coordinator_agent
+from Models.navigation_contract import NavigationAction
 from Services.hash.hash import encrypted
 from Services.redis.redis import ChatStore, ChatNotFoundError, ConcurrentChatError
 
@@ -23,6 +24,13 @@ class ChatRequest(BaseModel):
         return value.strip()
 
 
+class ChatResponse(BaseModel):
+    chat_id: UUID
+    query: str
+    response: str
+    action: NavigationAction | None = None
+
+
 def chat(body: ChatRequest, request: Request):
     query = body.search.strip()
     if request.client is None:
@@ -33,7 +41,10 @@ def chat(body: ChatRequest, request: Request):
         chat_id = str(body.chat_id) if body.chat_id else store.create_chat(user_id)
         history, version = store.snapshot(user_id, chat_id)
         page_context = {'current_url': str(body.url)} if body.url is not None else {}
-        response = coordinator_agent(llm=request.app.state.llm, query=query, history=history, **page_context)
+        navigator = getattr(request.app.state, 'voice_navigator', None)
+        decision = navigator.resolve(query) if navigator is not None else None
+        response = (decision.response if decision is not None else
+                    coordinator_agent(llm=request.app.state.llm, query=query, history=history, **page_context))
         store.save_turn(user_id, chat_id, query, response, expected_version=version, **page_context)
     except ChatNotFoundError:
         raise HTTPException(404, 'Conversa não encontrada.')
@@ -42,4 +53,7 @@ def chat(body: ChatRequest, request: Request):
     except (RedisError, ValueError):
         logging.getLogger(__name__).exception('Falha na configuração ou persistência da conversa')
         raise HTTPException(503, 'Memória de conversa indisponível. Tente novamente mais tarde.')
-    return {'chat_id': chat_id, 'query': query, 'response': response}
+    reply = {'chat_id': chat_id, 'query': query, 'response': response}
+    if decision is not None and decision.action is not None:
+        reply['action'] = decision.action.model_dump(mode='json')
+    return reply

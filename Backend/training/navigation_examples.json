@@ -1,0 +1,268 @@
+{
+  "train": {
+    "vestibular": [
+      "Abra a página do vestibular",
+      "Quero me inscrever na PUC",
+      "Me leva ao portal de ingresso",
+      "Acesse o site de inscrição",
+      "Entre na página do processo seletivo",
+      "Dor, mostre a página das inscrições",
+      "Quero abrir o vestibular da PUC Campinas",
+      "Pode me levar ao vestibular?",
+      "Vai direto pro portal do vestibular",
+      "Onde me inscrevo?",
+      "Por favor, abra as inscrições do vestibular",
+      "Quero ir à página de ingresso"
+    ],
+    "graduacao": [
+      "Abra a página dos cursos de graduação",
+      "Me leve à lista de cursos",
+      "Acesse o catálogo da graduação",
+      "Mostre a página com os bacharelados",
+      "Quero ver a lista de licenciaturas",
+      "Vai pra página de cursos da faculdade",
+      "Abre o catálogo de cursos da PUC",
+      "Dor, entra na parte de graduação",
+      "Quero acessar a seção de graduação",
+      "Pode abrir o catálogo de cursos?",
+      "Me mande para as formações de graduação",
+      "Mostra o site dos cursos de graduação"
+    ],
+    "bolsas": [
+      "Abra a página de bolsas",
+      "Me leva à seção de financiamento estudantil",
+      "Acesse o site de crédito estudantil da PUC",
+      "Quero ver a página do ProUni",
+      "Dor, mostra a página com as bolsas de estudo",
+      "Pode abrir o link de empréstimo e financiamento?",
+      "Quero ir aos descontos da faculdade",
+      "Entre na página do FIES",
+      "Me direcione para bolsas e financiamentos",
+      "Abre o site de bolsas da universidade",
+      "Pode me levar para o crédito estudantil?",
+      "Manda pra página de bolsas"
+    ],
+    "contatos": [
+      "Abra a página de contatos oficiais",
+      "Me leve aos contatos da universidade",
+      "Acesse a seção de atendimento da PUC",
+      "Mostre a página de telefones da faculdade",
+      "Vai para o site de contato da instituição",
+      "Quero ir ao atendimento da PUC Campinas",
+      "Dor, abra a lista de contatos",
+      "Entra na página de falar com o atendimento",
+      "Pode abrir o fale conosco?",
+      "Leva pra seção de contato",
+      "Quero acessar o diretório de telefones",
+      "Abre o link de contatos institucionais"
+    ],
+    "manual_candidato": [
+      "Abra o Manual do Candidato",
+      "Acesse o guia do candidato em PDF",
+      "Me leve ao manual do vestibular",
+      "Quero ver o guia do vestibular",
+      "Dor, abra a página do Manual do Candidato",
+      "Mostra o arquivo do guia do candidato",
+      "Quero acessar o manual do candidato no site",
+      "Pode abrir o guia do vestibular?",
+      "Entra no manual do candidato a graduação",
+      "Abra o link para o manual do vestibular",
+      "Me direcione ao guia do candidato para ler",
+      "Vai pra página do manual do candidato"
+    ],
+    "area_aluno": [
+      "Abra a área logada",
+      "Me leve para a área do aluno",
+      "Quero entrar no portal do aluno",
+      "Acesse o portal acadêmico",
+      "Dor, abre o login de aluno",
+      "Me direcione ao Lyceum",
+      "Entra na área logada de graduação",
+      "Pode abrir a área do aluno?",
+      "Quero ir à tela do portal do aluno",
+      "Onde acesso a área logada?",
+      "Mostre a página do portal acadêmico",
+      "Vai para a tela de login de aluno"
+    ],
+    "responder": [
+      "Quais bolsas existem?",
+      "Até que dia posso me inscrever?",
+      "Como funciona o vestibular?",
+      "Quando sai o resultado da prova?",
+      "Como solicitar os documentos da matrícula?",
+      "Você pode me dizer quais são os contatos oficiais?",
+      "Me conta o que está no manual do candidato",
+      "Qual é o telefone do atendimento?",
+      "O que é a área logada?",
+      "Quantos semestres tem o curso de administração?",
+      "Que horas o atendimento fecha?",
+      "Qual é a diferença entre ProUni e FIES?",
+      "Tem graduação de pesquisa aplicada?",
+      "Mostre como faço para me inscrever",
+      "Mostre quais bolsas estão disponíveis",
+      "Mostra o prazo que está no manual do vestibular",
+      "Mostra como entrar na área do aluno",
+      "Mostre o telefone do atendimento na resposta",
+      "Não abra as inscrições, só me diga o dia",
+      "Quero ver quais documentos a matrícula exige",
+      "Mostre quanto custa a inscrição",
+      "Explique como posso acessar o guia do candidato",
+      "Mostra quais cursos exigem aula integral",
+      "De que forma consulto o resultado do processo seletivo?"
+    ],
+    "esclarecer": [
+      "Abre a página",
+      "Me leva para lá",
+      "Navegue para onde preciso ir",
+      "Pode abrir o site?",
+      "Acesse algum lugar pra mim",
+      "Abra qualquer coisa",
+      "Vai direto pra próxima",
+      "Abra as bolsas ou os cursos",
+      "Abre o Google",
+      "Me leva ao aplicativo da prefeitura",
+      "Acesse o site do banco",
+      "Abre aquela outra página",
+      "Entre no portal que eu falei",
+      "Abra o manual ou meus boletos",
+      "Me leve à página de diploma e da biblioteca",
+      "Acesse o curso ou o manual, tanto faz",
+      "Abre minha conta para pagar a mensalidade",
+      "Abra simultaneamente os contatos e as bolsas"
+    ]
+  },
+  "validation": {
+    "vestibular": [
+      "Você pode abrir as inscrições?",
+      "Me leve ao site do processo seletivo",
+      "Abre pra mim o vestibular atual",
+      "Quero entrar na página de ingresso da universidade"
+    ],
+    "graduacao": [
+      "Abra a lista de graduação da universidade",
+      "Me direcione ao índice de cursos",
+      "Mostre o catálogo de licenciaturas",
+      "Quero acessar os cursos que a PUC oferece"
+    ],
+    "bolsas": [
+      "Me leve ao link de descontos na mensalidade",
+      "Abre pra mim a seção das bolsas de estudo",
+      "Quero acessar o financiamento para graduação",
+      "Mostre onde fica a página do FIES"
+    ],
+    "contatos": [
+      "Pode me levar ao site de contatos oficiais?",
+      "Quero ir até a lista de telefones de atendimento",
+      "Mostra a página onde ficam os contatos da PUC",
+      "Abra o atendimento institucional para mim"
+    ],
+    "manual_candidato": [
+      "Quero abrir o PDF do guia do candidato",
+      "Abre pra mim o manual do candidato do vestibular",
+      "Me leve ao arquivo do manual do vestibular",
+      "Acesse a página do guia do vestibular da PUC"
+    ],
+    "area_aluno": [
+      "Abra para mim o portal do aluno de graduação",
+      "Me leva à tela de entrada da área logada",
+      "Quero acessar a área do aluno institucional",
+      "Mostra a página pra fazer o login de aluno"
+    ],
+    "responder": [
+      "Qual a data final das inscrições?",
+      "Que documentos eu uso para a bolsa?",
+      "Como falo com o pessoal da faculdade?",
+      "Me mostre quais papéis aparecem no manual do candidato",
+      "Qual telefone eu ligo para o vestibular?",
+      "O que eu faço se esquecer a senha do portal do aluno?",
+      "Mostra como normalmente são os cursos de graduação",
+      "Qual tipo de financiamento tem?",
+      "Informe o horário de atendimento",
+      "Mostra como preencho o cadastro para me inscrever",
+      "Qual é o valor para realizar a inscrição?",
+      "Não me leve ao portal do aluno, quero instruções"
+    ],
+    "esclarecer": [
+      "Abre a página que eu quero",
+      "Me mande para qualquer site",
+      "Por favor, abra o site do YouTube",
+      "Acesse até lá",
+      "Abre a página de bolsas ou de telefones",
+      "Acesse a página do fornecedor de internet",
+      "Pode me levar pro lugar certo?",
+      "Acesse minha conta de rede social",
+      "Abra os cursos e a área logada de uma vez",
+      "Me leva ao site de matriculas sem indicar o programa"
+    ]
+  },
+  "test": {
+    "vestibular": [
+      "Dor, abre a página para fazer inscrição no vestibular",
+      "Quero ir direto ao processo seletivo da PUC",
+      "Poderia me levar para o site de ingresso?",
+      "Vai para a página onde começa o vestibular",
+      "Onde posso me inscrever para a próxima seleção?"
+    ],
+    "graduacao": [
+      "Me leve para a lista das graduações, quero ver os cursos",
+      "Entre no site que lista a graduação da PUC",
+      "Abre pra mim a relação de cursos da universidade",
+      "Quero ir direto aos bacharelados da faculdade",
+      "Dor, pode mostrar a página com os cursos de graduação?"
+    ],
+    "bolsas": [
+      "Por favor, acesse a página das bolsas e descontos",
+      "Me leva ao site de financiamento da mensalidade",
+      "Abra a parte que tem bolsas pra estudante",
+      "Quero ir direto ao crédito estudantil da PUC",
+      "Pode me mostrar o site de bolsa do ProUni?"
+    ],
+    "contatos": [
+      "Dor, quero acessar a página de contatos e e-mails da universidade",
+      "Abra a página que lista o telefone de cada setor",
+      "Quero ver o site com contatos oficiais da PUC",
+      "Me direcione à página de atendimento para eu falar com eles",
+      "Vai pro link de contatos da universidade"
+    ],
+    "manual_candidato": [
+      "Acesse o Manual do Candidato para eu consultar no navegador",
+      "Pode me levar ao guia do candidato da PUC?",
+      "Abra direto o arquivo do manual do vestibular",
+      "Quero ver a página do guia do vestibular em vez de ouvir um resumo",
+      "Me mande o guia do candidato direto na tela"
+    ],
+    "area_aluno": [
+      "Quero acessar o portal acadêmico dos alunos de graduação",
+      "Abre só a entrada da área do aluno",
+      "Me leve direto para a área logada do estudante",
+      "Posso entrar na área do aluno?",
+      "Dor, me leva para a tela do Lyceum"
+    ],
+    "responder": [
+      "Quais são os descontos para graduação?",
+      "Quando começa a inscrição na PUC?",
+      "Mostra o telefone que eu uso para chamar o atendimento",
+      "Posso me inscrever usando a nota do Enem?",
+      "Mostre em texto quais são as etapas da inscrição",
+      "Mostra se os cursos têm opções noturnas",
+      "Mostre quais são as regras da bolsa de estudo",
+      "Quero ver quais documentos entrego no dia da matrícula",
+      "Como é a recuperação de senha da área logada?",
+      "Qual é a página que explica o pagamento da inscrição?",
+      "Não abra o manual do candidato, só leia as etapas",
+      "Quais são os horários dos contatos do vestibular?"
+    ],
+    "esclarecer": [
+      "Dor, abre direto para mim",
+      "Quero ir para uma dessas páginas",
+      "Abre o Spotify",
+      "Acesse o site do supermercado",
+      "Me leve pra página de bolsas ou de graduação",
+      "Por favor, navegue para um lugar",
+      "Entre no endereço que eu pensei",
+      "Mostre o site dos empregos do governo",
+      "Abre uma aba, pode ser aquela",
+      "Acesse o site que eu mandei https://example.com/"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "encoder_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "seed": 42,
+  "data_origin": "exemplos de desenvolvimento escritos em português",
+  "dataset_sha256": "d0ed2a30893e21dd9245f397cd5256c8b1b4c624c33293f4c246a8db30a85b06",
+  "checkpoint_sha256": "592993424c28b100a9bf73df4e103943c99d054572e69c9af4ea16aa3540e99a",
+  "training_examples": 114,
+  "best_epoch": 54,
+  "validation_loss": 0.7047901749610901,
+  "minimum_score": 0.55,
+  "minimum_margin": 0.1,
+  "validation": {
+    "examples": 46,
+    "classifier_accuracy": 0.7391304347826086,
+    "navigation_requests": 24,
+    "correct_destinations": 21,
+    "incorrect_redirects": 0,
+    "navigation_precision": 1.0,
+    "navigation_coverage": 0.875,
+    "clarifications": 13,
+    "routed_to_rag": 12
+  },
+  "test": {
+    "examples": 52,
+    "classifier_accuracy": 0.8461538461538461,
+    "navigation_requests": 30,
+    "correct_destinations": 29,
+    "incorrect_redirects": 0,
+    "navigation_precision": 1.0,
+    "navigation_coverage": 0.9666666666666667,
+    "clarifications": 9,
+    "routed_to_rag": 14
+  },
+  "mlflow_run_id": "873db8d840e7417994f1886f7df39cf6"
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Dør",
+  "description": "Navegação por voz na PUC-Campinas, com abertura de páginas e orientação acessível.",
+  "version": "1.2.0",
+  "permissions": ["storage", "offscreen"],
+  "background": { "service_worker": "background.js" },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "host_permissions": ["http://127.0.0.1/*", "https://huggingface.co/*", "https://*.hf.co/*", "https://cdn.jsdelivr.net/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["nn.js", "tfidf.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "train.html",
+  "web_accessible_resources": [
+    { "resources": ["models/intent.json"], "matches": ["https://*/*", "http://*/*"] }
+  ]
+}
