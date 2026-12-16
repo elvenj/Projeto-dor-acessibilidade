@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Dør — Assistente Multimodal Acessível (PUC-Campinas)",
+  "version": "2.0.0",
+  "description": "Navegação assistiva por voz e destaque visual direto para pessoas com baixa visão no portal da PUC-Campinas.",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://*.puc-campinas.edu.br/*",
+    "http://localhost:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.puc-campinas.edu.br/*"],
+      "css": ["overlay.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

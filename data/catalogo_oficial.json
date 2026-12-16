@@ -1,0 +1,548 @@
+[
+  {
+    "texto": "Livretes de Questões e Gabaritos - Vestibular 2027 1º Semestre (23 e 24/10)",
+    "url": "https://vestibular.puc-campinas.edu.br/resultados/vestibular-2027/",
+    "contexto": "",
+    "descricao": "Livretes de Questões e Gabaritos - Vestibular 2027 1º Semestre (23 e 24/10) | | resultados vestibular 2027",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Manual do Candidato",
+    "url": "https://vestibular.puc-campinas.edu.br/manual-do-candidato/",
+    "contexto": "",
+    "descricao": "Manual do Candidato | | manual do candidato",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Destaques",
+    "url": "https://vestibular.puc-campinas.edu.br/destaque/",
+    "contexto": "",
+    "descricao": "Destaques | | destaque",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Administração",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/administracao/",
+    "contexto": "",
+    "descricao": "Administração | | curso administracao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Administração - Marketing e Inovação",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/administracao-marketing-e-inovacao/",
+    "contexto": "",
+    "descricao": "Administração - Marketing e Inovação | | curso administracao marketing e inovacao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Administração – Comércio Exterior",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/administracao-comercio-exterior/",
+    "contexto": "",
+    "descricao": "Administração – Comércio Exterior | | curso administracao comercio exterior",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Administração – Finanças Corporativas e Mercado de Capitais",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/administracao-financas-corporativas-e-mercado-de-capitais/",
+    "contexto": "",
+    "descricao": "Administração – Finanças Corporativas e Mercado de Capitais | | curso administracao financas corporativas e mercado de capitais",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Arquitetura e Urbanismo",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/arquitetura-e-urbanismo/",
+    "contexto": "",
+    "descricao": "Arquitetura e Urbanismo | | curso arquitetura e urbanismo",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Artes Visuais - Ênfase em Arte e Tecnologia – Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/artes-visuais-bacharelado/",
+    "contexto": "",
+    "descricao": "Artes Visuais - Ênfase em Arte e Tecnologia – Bacharelado | | curso artes visuais bacharelado",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Artes Visuais – Licenciatura",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/artes-visuais-licenciatura/",
+    "contexto": "",
+    "descricao": "Artes Visuais – Licenciatura | | curso artes visuais licenciatura",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Biomedicina",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/biomedicina/",
+    "contexto": "",
+    "descricao": "Biomedicina | | curso biomedicina",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Cibersegurança - Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/ciberseguranca/",
+    "contexto": "",
+    "descricao": "Cibersegurança - Bacharelado | | curso ciberseguranca",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Ciência de dados e Inteligência Artificial",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/ciencia-de-dados-e-inteligencia-artificial/",
+    "contexto": "",
+    "descricao": "Ciência de dados e Inteligência Artificial | | curso ciencia de dados e inteligencia artificial",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Ciências Biológicas – Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/ciencias-biologicas-bacharelado/",
+    "contexto": "",
+    "descricao": "Ciências Biológicas – Bacharelado | | curso ciencias biologicas bacharelado",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Ciências Biológicas – Licenciatura",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/ciencias-biologicas-licenciatura/",
+    "contexto": "",
+    "descricao": "Ciências Biológicas – Licenciatura | | curso ciencias biologicas licenciatura",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Ciências Contábeis",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/ciencias-contabeis/",
+    "contexto": "",
+    "descricao": "Ciências Contábeis | | curso ciencias contabeis",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Ciências Econômicas",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/ciencias-economicas/",
+    "contexto": "",
+    "descricao": "Ciências Econômicas | | curso ciencias economicas",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Novo Cinema e Audiovisual",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/cinema-e-audiovisual/",
+    "contexto": "",
+    "descricao": "Novo Cinema e Audiovisual | | curso cinema e audiovisual",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Novo Design de Games",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/design-de-games/",
+    "contexto": "",
+    "descricao": "Novo Design de Games | | curso design de games",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Design de Moda",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/design-de-moda/",
+    "contexto": "",
+    "descricao": "Design de Moda | | curso design de moda",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Design Digital",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/design-digital/",
+    "contexto": "",
+    "descricao": "Design Digital | | curso design digital",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Direito",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/direito/",
+    "contexto": "",
+    "descricao": "Direito | | curso direito",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Educação Física – Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/educacao-fisica-bacharelado/",
+    "contexto": "",
+    "descricao": "Educação Física – Bacharelado | | curso educacao fisica bacharelado",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Educação Física – Licenciatura",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/educacao-fisica-licenciatura/",
+    "contexto": "",
+    "descricao": "Educação Física – Licenciatura | | curso educacao fisica licenciatura",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Enfermagem",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/enfermagem/",
+    "contexto": "",
+    "descricao": "Enfermagem | | curso enfermagem",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Agronômica",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-agronomica/",
+    "contexto": "",
+    "descricao": "Engenharia Agronômica | | curso engenharia agronomica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Ambiental e Sanitária",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-ambiental-e-sanitaria/",
+    "contexto": "",
+    "descricao": "Engenharia Ambiental e Sanitária | | curso engenharia ambiental e sanitaria",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Biomédica",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-biomedica/",
+    "contexto": "",
+    "descricao": "Engenharia Biomédica | | curso engenharia biomedica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Civil",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-civil/",
+    "contexto": "",
+    "descricao": "Engenharia Civil | | curso engenharia civil",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia de Alimentos",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-de-alimentos/",
+    "contexto": "",
+    "descricao": "Engenharia de Alimentos | | curso engenharia de alimentos",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia de Computação",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-de-computacao/",
+    "contexto": "",
+    "descricao": "Engenharia de Computação | | curso engenharia de computacao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia de Controle e Automação",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-de-controle-e-automacao/",
+    "contexto": "",
+    "descricao": "Engenharia de Controle e Automação | | curso engenharia de controle e automacao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia de Produção",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-de-producao/",
+    "contexto": "",
+    "descricao": "Engenharia de Produção | | curso engenharia de producao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia de Software",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-de-software/",
+    "contexto": "",
+    "descricao": "Engenharia de Software | | curso engenharia de software",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Elétrica",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-eletrica/",
+    "contexto": "",
+    "descricao": "Engenharia Elétrica | | curso engenharia eletrica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Mecânica",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-mecanica/",
+    "contexto": "",
+    "descricao": "Engenharia Mecânica | | curso engenharia mecanica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Engenharia Química",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/engenharia-quimica/",
+    "contexto": "",
+    "descricao": "Engenharia Química | | curso engenharia quimica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Farmácia",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/farmacia/",
+    "contexto": "",
+    "descricao": "Farmácia | | curso farmacia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Filosofia – Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/filosofia-bacharelado/",
+    "contexto": "",
+    "descricao": "Filosofia – Bacharelado | | curso filosofia bacharelado",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Filosofia – Licenciatura",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/filosofia-licenciatura/",
+    "contexto": "",
+    "descricao": "Filosofia – Licenciatura | | curso filosofia licenciatura",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Fisioterapia",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/fisioterapia/",
+    "contexto": "",
+    "descricao": "Fisioterapia | | curso fisioterapia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Fonoaudiologia",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/fonoaudiologia/",
+    "contexto": "",
+    "descricao": "Fonoaudiologia | | curso fonoaudiologia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Gastronomia (Superior de Tecnologia)",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/gastronomia/",
+    "contexto": "",
+    "descricao": "Gastronomia (Superior de Tecnologia) | | curso gastronomia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Gestão da Tecnologia da Informação (Superior de Tecnologia)",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/gestao-da-tecnologia-da-informacao/",
+    "contexto": "",
+    "descricao": "Gestão da Tecnologia da Informação (Superior de Tecnologia) | | curso gestao da tecnologia da informacao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "História – Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/historia-bacharelado/",
+    "contexto": "",
+    "descricao": "História – Bacharelado | | curso historia bacharelado",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "História – Licenciatura",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/historia-licenciatura/",
+    "contexto": "",
+    "descricao": "História – Licenciatura | | curso historia licenciatura",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Jornalismo",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/jornalismo/",
+    "contexto": "",
+    "descricao": "Jornalismo | | curso jornalismo",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Letras: Português/Inglês – Bacharelado",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/letras-portugues-ingles-bacharelado/",
+    "contexto": "",
+    "descricao": "Letras: Português/Inglês – Bacharelado | | curso letras portugues ingles bacharelado",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Letras: Português/Inglês – Licenciatura",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/letras-portugues-ingles-licenciatura/",
+    "contexto": "",
+    "descricao": "Letras: Português/Inglês – Licenciatura | | curso letras portugues ingles licenciatura",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Matemática - Ênfase em Informática Educativa",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/matematica/",
+    "contexto": "",
+    "descricao": "Matemática - Ênfase em Informática Educativa | | curso matematica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Medicina",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/medicina/",
+    "contexto": "",
+    "descricao": "Medicina | | curso medicina",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Medicina Veterinária",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/medicina-veterinaria/",
+    "contexto": "",
+    "descricao": "Medicina Veterinária | | curso medicina veterinaria",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Nutrição",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/nutricao/",
+    "contexto": "",
+    "descricao": "Nutrição | | curso nutricao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Odontologia",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/odontologia/",
+    "contexto": "",
+    "descricao": "Odontologia | | curso odontologia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Pedagogia",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/pedagogia/",
+    "contexto": "",
+    "descricao": "Pedagogia | | curso pedagogia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Psicologia",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/psicologia/",
+    "contexto": "",
+    "descricao": "Psicologia | | curso psicologia",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Publicidade e Propaganda",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/publicidade-e-propaganda/",
+    "contexto": "",
+    "descricao": "Publicidade e Propaganda | | curso publicidade e propaganda",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Química - Ênfase em Química Tecnológica",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/quimica/",
+    "contexto": "",
+    "descricao": "Química - Ênfase em Química Tecnológica | | curso quimica",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Relações Internacionais",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/relacoes-internacionais/",
+    "contexto": "",
+    "descricao": "Relações Internacionais | | curso relacoes internacionais",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Relações Públicas",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/relacoes-publicas/",
+    "contexto": "",
+    "descricao": "Relações Públicas | | curso relacoes publicas",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Serviço Social",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/servico-social/",
+    "contexto": "",
+    "descricao": "Serviço Social | | curso servico social",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Sistemas de Informação",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/sistemas-de-informacao/",
+    "contexto": "",
+    "descricao": "Sistemas de Informação | | curso sistemas de informacao",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Tecnologia da Informação para Negócios Digitais",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/tecnologia-da-informacao-para-negocios-digitais/",
+    "contexto": "",
+    "descricao": "Tecnologia da Informação para Negócios Digitais | | curso tecnologia da informacao para negocios digitais",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Terapia Ocupacional",
+    "url": "https://vestibular.puc-campinas.edu.br/curso/terapia-ocupacional/",
+    "contexto": "",
+    "descricao": "Terapia Ocupacional | | curso terapia ocupacional",
+    "origem": "elementos_cursos.json"
+  },
+  {
+    "texto": "Inscrições Encerradas",
+    "url": "https://puccampinasinscricao.crmeducacional.com/login/1016",
+    "contexto": "fazer inscrição no vestibular processo seletivo graduação formulário de inscrição",
+    "descricao": "Inscrições Encerradas | fazer inscrição no vestibular processo seletivo graduação formulário de inscrição | login 1016",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Acessar Cartão de Confirmação de Inscrição",
+    "url": "https://portal-ingresso.puc-campinas.edu.br/processo-seletivo/r/historico",
+    "contexto": "onde vai ser a prova local de prova sala endereço horário",
+    "descricao": "Acessar Cartão de Confirmação de Inscrição | onde vai ser a prova local de prova sala endereço horário | processo seletivo r historico",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Edital 005/2026",
+    "url": "https://vestibular.puc-campinas.edu.br/edital-005-2026.pdf",
+    "contexto": "normas regras do processo seletivo critérios",
+    "descricao": "Edital 005/2026 | normas regras do processo seletivo critérios | edital 005 2026.pdf",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Manual do Candidato em LIBRAS",
+    "url": "https://vimeo.com/showcase/12385715",
+    "contexto": "acessível para surdos língua de sinais acessibilidade",
+    "descricao": "Manual do Candidato em LIBRAS | acessível para surdos língua de sinais acessibilidade | showcase 12385715",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Transferência Externa",
+    "url": "https://puccampinasinscricao.crmeducacional.com/login/4009",
+    "contexto": "formas de ingresso transferir de outra faculdade",
+    "descricao": "Transferência Externa | formas de ingresso transferir de outra faculdade | login 4009",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Portador de Diploma",
+    "url": "https://puccampinasinscricao.crmeducacional.com/login/5011",
+    "contexto": "formas de ingresso segunda graduação já tenho diploma",
+    "descricao": "Portador de Diploma | formas de ingresso segunda graduação já tenho diploma | login 5011",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Crédito Estudantil Pró-Futuro",
+    "url": "https://creditoestudantil.puc-campinas.edu.br/",
+    "contexto": "financiamento financiar a faculdade pagar depois de formado",
+    "descricao": "Crédito Estudantil Pró-Futuro | financiamento financiar a faculdade pagar depois de formado |",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "FIES",
+    "url": "https://www.puc-campinas.edu.br/estudantes-da-puc-campinas-podem-solicitar-adesao-ao-fies-2026-2/",
+    "contexto": "financiamento estudantil do governo financiar faculdade pagar depois",
+    "descricao": "FIES | financiamento estudantil do governo financiar faculdade pagar depois | estudantes da puc campinas podem solicitar adesao ao fies 2026 2",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Bolsa Vestibular Social",
+    "url": "https://wl.sis.puc-campinas.edu.br/websist/portal/vestibularsocial/resultados.aspx",
+    "contexto": "bolsa de estudo desconto na mensalidade bolsa 100 por cento",
+    "descricao": "Bolsa Vestibular Social | bolsa de estudo desconto na mensalidade bolsa 100 por cento | websist portal vestibularsocial resultados.aspx",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Bolsas e Financiamentos",
+    "url": "https://www.puc-campinas.edu.br/financiamento-bolsas/",
+    "contexto": "bolsa de estudo prouni fies desconto mensalidade",
+    "descricao": "Bolsas e Financiamentos | bolsa de estudo prouni fies desconto mensalidade | financiamento bolsas",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Central de Atendimento ao Aluno",
+    "url": "https://www.puc-campinas.edu.br/caa/",
+    "contexto": "fale conosco atendimento contato tirar dúvidas falar com alguém",
+    "descricao": "Central de Atendimento ao Aluno | fale conosco atendimento contato tirar dúvidas falar com alguém | caa",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Contatos Oficiais",
+    "url": "https://www.puc-campinas.edu.br/relacionamento/",
+    "contexto": "fale conosco telefone email contato secretaria",
+    "descricao": "Contatos Oficiais | fale conosco telefone email contato secretaria | relacionamento",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Programa de Acessibilidade",
+    "url": "https://www.puc-campinas.edu.br/prograd/proaces/",
+    "contexto": "atendimento especial recursos ledor prova ampliada pcd deficiência",
+    "descricao": "Programa de Acessibilidade | atendimento especial recursos ledor prova ampliada pcd deficiência | prograd proaces",
+    "origem": "elementos_portal.json"
+  },
+  {
+    "texto": "Provas Anteriores",
+    "url": "https://vestibular.puc-campinas.edu.br/provas-anteriores/",
+    "contexto": "provas antigas gabaritos estudar baixar provas",
+    "descricao": "Provas Anteriores | provas antigas gabaritos estudar baixar provas | provas anteriores",
+    "origem": "elementos_portal.json"
+  }
+]

@@ -1,0 +1,146 @@
+/* Modo Alto Contraste aplicado ao portal da PUC-Campinas */
+html.dor-high-contrast,
+html.dor-high-contrast body,
+html.dor-high-contrast main,
+html.dor-high-contrast section,
+html.dor-high-contrast div,
+html.dor-high-contrast header,
+html.dor-high-contrast footer {
+  background-color: #090d16 !important;
+  color: #f8fafc !important;
+  border-color: #38bdf8 !important;
+}
+
+html.dor-high-contrast a {
+  color: #facc15 !important;
+  text-decoration: underline !important;
+}
+
+/* Destaque visual direto no link vencedor encontrado no DOM */
+.dor-link-destacado {
+  outline: 5px solid #facc15 !important;
+  outline-offset: 4px !important;
+  background-color: #fef08a !important;
+  color: #090d16 !important;
+  font-weight: 900 !important;
+  padding: 6px 10px !important;
+  border-radius: 6px !important;
+  box-shadow: 0 0 0 8px rgba(250, 204, 21, 0.35) !important;
+  scroll-margin-top: 140px !important;
+}
+
+/* Painel flutuante acessível Dør */
+#dor-panel {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 380px;
+  max-width: calc(100vw - 40px);
+  background: #0f172a !important;
+  color: #f8fafc !important;
+  border: 3px solid #38bdf8 !important;
+  border-radius: 14px;
+  padding: 16px;
+  z-index: 2147483647;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.45;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+}
+
+#dor-panel header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  background: transparent !important;
+}
+
+#dor-panel h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #38bdf8 !important;
+}
+
+#dor-panel .dor-controls {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  background: transparent !important;
+}
+
+#dor-panel button {
+  background: #38bdf8 !important;
+  color: #090d16 !important;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#dor-panel button.secondary {
+  background: #1e293b !important;
+  color: #f8fafc !important;
+  border: 2px solid #38bdf8 !important;
+}
+
+#dor-panel button.recording {
+  background: #ef4444 !important;
+  color: #ffffff !important;
+}
+
+#dor-panel button:focus-visible,
+#dor-panel input:focus-visible,
+#dor-panel a:focus-visible {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 2px;
+}
+
+#dor-target-card {
+  display: none;
+  background: #fef08a !important;
+  color: #090d16 !important;
+  border: 3px solid #eab308 !important;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+#dor-target-card a {
+  display: block;
+  margin-top: 4px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #090d16 !important;
+  text-decoration: underline !important;
+}
+
+#dor-log {
+  background: #1e293b !important;
+  border-radius: 8px;
+  padding: 10px;
+  max-height: 150px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+#dor-form {
+  display: flex;
+  gap: 6px;
+  background: transparent !important;
+}
+
+#dor-input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 2px solid #38bdf8 !important;
+  background: #090d16 !important;
+  color: #f8fafc !important;
+  font-size: 0.95rem;
+}
